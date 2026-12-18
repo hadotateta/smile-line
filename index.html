@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة سمايل لاين لطب الأسنان | Smile Line Dental Clinic</title>
+<style>
+:root{
+  --navy:#0b2338; --navy-2:#133b57; --mint:#10b5a0; --mint-dark:#0a8c7c;
+  --sand:#f5f9fb; --ink:#12242f; --muted:#5c7280; --line:#e2ecf1; --white:#fff;
+  --radius:18px; --shadow:0 14px 40px rgba(11,35,56,.09); --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+.hero-grid>*{min-width:0}
+h1{overflow-wrap:anywhere}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:.2s}
+.btn-main{background:var(--mint);color:#04231f;box-shadow:0 10px 24px rgba(16,181,160,.32)}
+.btn-main:hover{background:#0ec2ab;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-line{background:#fff;color:var(--navy);border:1px solid var(--line);box-shadow:var(--shadow)}
+
+/* ===== header ===== */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:18px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;color:var(--navy);letter-spacing:-.2px}
+.logo-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,var(--mint),#0d8f9e);display:grid;place-items:center;color:#fff;font-size:19px;box-shadow:0 6px 16px rgba(16,181,160,.35)}
+.logo small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.6px}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:600;color:#33475a}
+.menu a:hover{color:var(--mint-dark)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.lang{background:var(--sand);border:1px solid var(--line);color:var(--navy);width:42px;height:38px;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer}
+.tel{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--navy);font-size:15px;direction:ltr}
+
+/* ===== hero ===== */
+.hero{position:relative;overflow:hidden;background:
+   radial-gradient(1100px 520px at 88% -10%, rgba(16,181,160,.30), transparent 60%),
+   radial-gradient(900px 480px at 8% 110%, rgba(19,59,87,.35), transparent 62%),
+   linear-gradient(160deg,#08202f 0%,#0b2338 45%,#123c58 100%);
+   color:#fff}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px, transparent 1px);background-size:22px 22px;opacity:.35;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:74px 0 84px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(16,181,160,.16);border:1px solid rgba(16,181,160,.45);color:#8ef0e2;padding:7px 15px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:20px}
+h1{font-size:52px;line-height:1.18;margin:0 0 18px;letter-spacing:-1px;font-weight:800}
+h1 em{font-style:normal;color:#5ee3cf}
+.hero p.lead{font-size:18px;color:#c7d8e3;margin:0 0 30px;max-width:520px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.trust{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.16);padding-top:22px}
+.trust div strong{display:block;font-size:22px;color:#fff}
+.trust div span{font-size:13px;color:#9fb8c8}
+.hero-card{position:relative;background:linear-gradient(170deg,#fff,#eef7f9);border-radius:26px;padding:24px;color:var(--ink);box-shadow:0 30px 70px rgba(3,16,26,.45)}
+.hero-card h3{margin:0 0 4px;font-size:17px;color:var(--navy)}
+.hero-card p.hint{margin:0 0 16px;font-size:13px;color:var(--muted)}
+.slot{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:9px;font-size:14px;font-weight:600;background:#fff}
+.slot span.tag{font-size:11px;font-weight:800;color:#0a8c7c;background:#e2f8f4;padding:3px 9px;border-radius:999px}
+.hero-card .btn{width:100%;justify-content:center;margin-top:8px}
+.tooth{position:absolute;top:-26px;left:-26px;width:74px;height:74px;border-radius:20px;background:linear-gradient(140deg,#10b5a0,#0d8f9e);display:grid;place-items:center;font-size:34px;box-shadow:0 14px 30px rgba(16,181,160,.4);transform:rotate(-8deg)}
+
+/* ===== sections ===== */
+section{padding:78px 0}
+.sec-head{max-width:620px;margin:0 auto 44px;text-align:center}
+.kicker{color:var(--mint-dark);font-weight:800;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:36px;margin:0 0 12px;color:var(--navy);letter-spacing:-.7px;font-weight:800;line-height:1.25}
+.sec-head p{margin:0;color:var(--muted);font-size:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfe6ea}
+.icon{width:50px;height:50px;border-radius:14px;background:var(--sand);display:grid;place-items:center;font-size:24px;margin-bottom:16px;border:1px solid var(--line)}
+.card h3{margin:0 0 7px;font-size:18px;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.services{background:var(--sand)}
+
+.why{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.why-list{display:grid;gap:16px}
+.why-item{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.why-item b{display:block;color:var(--navy);font-size:16px}
+.why-item small{color:var(--muted);font-size:14px}
+.check{flex:0 0 34px;height:34px;border-radius:50%;background:#e2f8f4;color:var(--mint-dark);display:grid;place-items:center;font-weight:900}
+.why-visual{position:relative;border-radius:24px;min-height:400px;background:linear-gradient(150deg,#0b2338,#164b6b);overflow:hidden;box-shadow:var(--shadow);display:grid;place-items:center}
+.why-visual .big{font-size:120px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.why-visual .badge{position:absolute;background:#fff;border-radius:14px;padding:12px 16px;font-size:13px;font-weight:800;color:var(--navy);box-shadow:var(--shadow)}
+.why-visual .b1{top:26px;right:24px}
+.why-visual .b2{bottom:26px;left:24px;display:flex;gap:8px;align-items:center;color:var(--mint-dark)}
+
+.docs{background:var(--navy);color:#fff}
+.docs h2{color:#fff}
+.docs .sec-head p{color:#a9c1d1}
+.doc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:22px;text-align:center}
+.doc .avatar{width:78px;height:78px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-size:30px;background:linear-gradient(140deg,#10b5a0,#0d8f9e)}
+.doc h3{margin:0 0 3px;font-size:17px;color:#fff}
+.doc .role{color:#5ee3cf;font-size:13px;font-weight:700;margin-bottom:10px}
+.doc p{color:#a9c1d1;font-size:13.5px;margin:0}
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;position:relative}
+.quote .stars{color:#f5b301;letter-spacing:2px;font-size:14px;margin-bottom:12px}
+.quote p{color:#3a5060;font-size:15px;margin:0 0 18px}
+.quote .who{display:flex;align-items:center;gap:11px}
+.quote .who i{width:38px;height:38px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--navy)}
+.quote .who b{display:block;font-size:14px;color:var(--navy)}
+.quote .who small{color:var(--muted);font-size:12px}
+
+.book{background:linear-gradient(160deg,#eef7f9,#f8fbfc)}
+.book-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.field{margin-bottom:15px}
+.field label{display:block;font-size:13px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:11px;font-size:15px;font-family:inherit;background:#fbfdfe;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(16,181,160,.35);border-color:var(--mint)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center;margin-top:6px}
+.fineprint{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 0}
+.info-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.info-box h4{margin:0 0 8px;color:var(--navy);font-size:15px}
+.info-box p{margin:0;color:var(--muted);font-size:14.5px}
+.info-box .phone{font-size:20px;font-weight:800;color:var(--navy);direction:ltr;display:inline-block}
+
+footer{background:#071a27;color:#8ba7b8;padding:56px 0 96px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;font-size:14px;margin:0 0 14px;letter-spacing:.4px}
+footer a,footer p{color:#8ba7b8;font-size:14px;margin:0 0 9px;display:block}
+footer a:hover{color:#5ee3cf}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:18px;margin-bottom:12px}
+
+.mobile-bar{display:none}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,120px);background:#0b2338;color:#fff;padding:14px 22px;border-radius:12px;font-size:14px;font-weight:700;box-shadow:0 20px 40px rgba(0,0,0,.3);transition:.35s;z-index:99}
+.toast.on{transform:translate(-50%,0)}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:36px;padding:52px 0 64px}
+  h1{font-size:38px}
+  .why,.book-grid{grid-template-columns:1fr;gap:30px}
+  .grid-3,.grid-4,.quotes{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .menu{display:none}
+}
+@media(max-width:620px){
+  section{padding:54px 0}
+  h1{font-size:31px;letter-spacing:-.5px}
+  h2{font-size:26px}
+  .hero p.lead{font-size:16px}
+  .grid-3,.grid-4,.quotes{grid-template-columns:1fr}
+  .row2{grid-template-columns:1fr}
+  .trust{gap:16px}
+  .trust div strong{font-size:18px}
+  .nav{height:64px}
+  .tel span.num{display:none}
+  .hero-card{padding:20px}
+  .why-visual{min-height:280px}
+  .why-visual .big{font-size:84px}
+  footer{padding-bottom:104px}
+  .mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:80;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px;box-shadow:0 -8px 24px rgba(11,35,56,.12)}
+  .mobile-bar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:14px}
+  h1{font-size:28px}
+  .tooth{display:none}
+  .hero-grid{gap:26px}
+}
+
+.ico{width:1em;height:1em;display:inline-block;vertical-align:-.12em}
+.icon .ico{width:26px;height:26px}
+.why-visual .big{color:#fff}
+.story-visual{color:#fff}
+.tel .ico{width:17px;height:17px}
+.logo-mark .ico{width:20px;height:20px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <div class="logo-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c2.9 0 4.9 1.9 4.9 4.4 0 1.9-1 3-1.5 4.8-.4 1.6-.4 3.4-1.4 4.4-.9.9-1.9.4-1.9-1 0-1-.5-1.9-1.1-1.9s-1.1.9-1.1 1.9c0 1.4-1 1.9-1.9 1-1-1-1-2.8-1.4-4.4-.5-1.8-1.5-2.9-1.5-4.8 0-2.5 2-4.4 4.9-4.4z"/></svg></div>
+      <div>سمايل لاين<small>DENTAL CLINIC · MOHANDESSIN</small></div>
+    </div>
+    <nav class="menu">
+      <a href="#services" data-en="Services">خدماتنا</a>
+      <a href="#why" data-en="Why us">ليه إحنا</a>
+      <a href="#doctors" data-en="Doctors">الدكاترة</a>
+      <a href="#reviews" data-en="Reviews">آراء المرضى</a>
+      <a href="#book" data-en="Book">احجز موعد</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" id="langBtn">EN</button>
+      <a class="tel" href="tel:+201000000000"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> <span class="num">010 0000 0000</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill" data-en="● Booking open this week">● الحجز مفتوح النهاردة</span>
+      <h1 data-en="Your smile deserves the best care">ابتسامتك تستاهل <em>أحسن رعاية</em></h1>
+      <p class="lead" data-en="A modern dental clinic in Mohandessin. Implants, orthodontics, whitening and pediatric dentistry with German-standard sterilization and a team that explains every step before it starts.">عيادة أسنان حديثة في المهندسين. زراعة، تقويم، تبييض، وطب أسنان أطفال، بمعايير تعقيم ألماني وفريق بيشرحلك كل خطوة قبل ما تبدأ.</p>
+      <div class="hero-cta">
+        <a class="btn btn-main" href="https://wa.me/201000000000" data-en=" Book on WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> احجز على واتساب</a>
+        <a class="btn btn-ghost" href="#services" data-en="See services">شوف الخدمات</a>
+      </div>
+      <div class="trust">
+        <div><strong>+15</strong><span data-en="years of practice">سنة خبرة</span></div>
+        <div><strong>+9,000</strong><span data-en="happy patients">مريض</span></div>
+        <div><strong>4.9★</strong><span data-en="Google rating">تقييم جوجل</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="tooth"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c2.9 0 4.9 1.9 4.9 4.4 0 1.9-1 3-1.5 4.8-.4 1.6-.4 3.4-1.4 4.4-.9.9-1.9.4-1.9-1 0-1-.5-1.9-1.1-1.9s-1.1.9-1.1 1.9c0 1.4-1 1.9-1.9 1-1-1-1-2.8-1.4-4.4-.5-1.8-1.5-2.9-1.5-4.8 0-2.5 2-4.4 4.9-4.4z"/></svg></div>
+      <h3 data-en="Nearest available slots">أقرب مواعيد متاحة</h3>
+      <p class="hint" data-en="Same-day appointments for new patients">مواعيد في نفس اليوم للمرضى الجدد</p>
+      <div class="slot"><span data-en="Today · 5:30 PM">النهاردة · ٥:٣٠ م</span><span class="tag" data-en="Available">متاح</span></div>
+      <div class="slot"><span data-en="Today · 7:00 PM">النهاردة · ٧:٠٠ م</span><span class="tag" data-en="Available">متاح</span></div>
+      <div class="slot"><span data-en="Tomorrow · 12:00 PM">بكرة · ١٢:٠٠ م</span><span class="tag" data-en="Available">متاح</span></div>
+      <a class="btn btn-main" href="#book" data-en="Reserve a slot">احجز ميعادك</a>
+    </div>
+  </div>
+</div>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" data-en="OUR SERVICES">خدماتنا</div>
+      <h2 data-en="Everything your teeth need, in one place">كل اللي أسنانك محتاجاه في مكان واحد</h2>
+      <p data-en="Diagnosis first, then a clear treatment plan with the price before we start.">تشخيص الأول، وبعدها خطة علاج واضحة بالسعر قبل ما نبدأ.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card"><div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c2.9 0 4.9 1.9 4.9 4.4 0 1.9-1 3-1.5 4.8-.4 1.6-.4 3.4-1.4 4.4-.9.9-1.9.4-1.9-1 0-1-.5-1.9-1.1-1.9s-1.1.9-1.1 1.9c0 1.4-1 1.9-1.9 1-1-1-1-2.8-1.4-4.4-.5-1.8-1.5-2.9-1.5-4.8 0-2.5 2-4.4 4.9-4.4z"/></svg></div><h3 data-en="Dental implants">زراعة الأسنان</h3><p data-en="Immediate and delayed implants with 3D planning and international implant systems.">زراعة فورية ومتأخرة بتخطيط ثلاثي الأبعاد وأنظمة زراعة عالمية.</p></div>
+      <div class="card"><div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M8.2 14c1 1.4 2.3 2.1 3.8 2.1s2.8-.7 3.8-2.1"/></svg></div><h3 data-en="Orthodontics">تقويم الأسنان</h3><p data-en="Metal, ceramic and clear aligners, with a digital preview of the result.">تقويم معدني وسيراميك وتقويم شفاف، مع تصور رقمي للنتيجة.</p></div>
+      <div class="card"><div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.9 4.7 4.7 1.9-4.7 1.9L12 16.7l-1.9-4.7L5.4 10.1l4.7-1.9z"/><path d="M18 16.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><h3 data-en="Whitening & veneers">تبييض وفينير</h3><p data-en="In-clinic whitening in one session, and ultra-thin veneers that look natural.">تبييض في العيادة في جلسة واحدة، وفينير رقيق جدًا بشكل طبيعي.</p></div>
+      <div class="card"><div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5v15M4.5 12h15"/></svg></div><h3 data-en="Root canal treatment">علاج العصب</h3><p data-en="Rotary endodontics under magnification, usually in a single visit and pain-free.">علاج عصب بالتكبير وبدون ألم، غالبًا في زيارة واحدة.</p></div>
+      <div class="card"><div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5h16l-1.4-8.2-4.1 3.1L12 6.6l-2.5 5.8-4.1-3.1z"/></svg></div><h3 data-en="Crowns & bridges">تركيبات وجسور</h3><p data-en="Zirconia and E-max crowns, digitally scanned and fitted precisely.">زيركونيوم وإيماكس، ماسح رقمي وتركيب دقيق.</p></div>
+      <div class="card"><div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M6.2 20.5c0-3.2 2.6-5.8 5.8-5.8s5.8 2.6 5.8 5.8"/></svg></div><h3 data-en="Kids dentistry">أسنان الأطفال</h3><p data-en="A calm first visit, fluoride, sealants and habit correction for children.">زيارة أولى هادية، فلورايد، حشو وقائي، وتعديل العادات عند الأطفال.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap why">
+    <div>
+      <div class="kicker" data-en="WHY SMILE LINE">ليه سمايل لاين</div>
+      <h2 data-en="Comfort you can feel from the first visit">راحة تحسها من أول زيارة</h2>
+      <p style="color:var(--muted);margin:0 0 26px" data-en="No waiting for hours, no surprise bills. You get an appointment time, a written plan and a follow-up call after treatment.">مفيش انتظار بالساعات ولا فواتير مفاجئة. بتاخد ميعاد محدد، خطة مكتوبة، ومكالمة متابعة بعد العلاج.</p>
+      <div class="why-list">
+        <div class="why-item"><div class="check">✓</div><div><b data-en="Fixed appointment times">مواعيد محددة بالميعاد</b><small data-en="We book 30-minute slots, so you are seen on time.">كل مريض له وقته، فبتدخل في ميعادك.</small></div></div>
+        <div class="why-item"><div class="check">✓</div><div><b data-en="Price agreed before treatment">السعر قبل العلاج</b><small data-en="A written estimate before anything starts, with instalment options.">تقدير مكتوب قبل ما نبدأ، مع إمكانية تقسيط.</small></div></div>
+        <div class="why-item"><div class="check">✓</div><div><b data-en="Sterilization to German standard">تعقيم بمعايير ألمانية</b><small data-en="Class B autoclave, sealed instruments opened in front of you.">أوتوكلاف كلاس B، وأدوات مغلقة تتفتح قدامك.</small></div></div>
+      </div>
+    </div>
+    <div class="why-visual">
+      <div class="big"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M8.2 14c1 1.4 2.3 2.1 3.8 2.1s2.8-.7 3.8-2.1"/></svg></div>
+      <div class="badge b1" data-en="4.9 ★ · 380 Google reviews">٤.٩ ★ · ٣٨٠ تقييم</div>
+      <div class="badge b2"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2l7 2.9v5.6c0 4-2.9 7-7 8.1-4.1-1.1-7-4.1-7-8.1V6.1z"/><path d="M9 12l2.1 2.1L15.2 10"/></svg> <span data-en="Sterilization certificate">شهادة تعقيم</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="doctors" class="docs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" style="color:#5ee3cf" data-en="OUR TEAM">فريقنا</div>
+      <h2 data-en="Doctors you can ask anything">دكاترة تقدر تسألهم في أي حاجة</h2>
+      <p data-en="Every doctor here explains the treatment in plain language, before and after.">كل دكتور هنا بيشرح العلاج ببساطة، قبل وبعد.</p>
+    </div>
+    <div class="grid-3">
+      <div class="doc"><div class="avatar"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5.2 20.5c0-3.8 3-6.8 6.8-6.8s6.8 3 6.8 6.8"/></svg></div><h3 data-en="Dr. Ahmed Sabry">د. أحمد صبري</h3><div class="role" data-en="Implantology · 14 years">زراعة الأسنان · ١٤ سنة</div><p data-en="Master's in oral surgery, Cairo University. Over 1,800 implants placed.">ماجستير جراحة الفم، جامعة القاهرة. أكثر من ١٨٠٠ زرعة.</p></div>
+      <div class="doc"><div class="avatar"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5.2 20.5c0-3.8 3-6.8 6.8-6.8s6.8 3 6.8 6.8"/></svg></div><h3 data-en="Dr. Nourhan Adel">د. نورهان عادل</h3><div class="role" data-en="Orthodontics · 11 years">تقويم الأسنان · ١١ سنة</div><p data-en="Clear-aligner certified, treats teens and adults.">معتمدة في التقويم الشفاف، بتعالج المراهقين والكبار.</p></div>
+      <div class="doc"><div class="avatar"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5.2 20.5c0-3.8 3-6.8 6.8-6.8s6.8 3 6.8 6.8"/></svg></div><h3 data-en="Dr. Karim Fouad">د. كريم فؤاد</h3><div class="role" data-en="Cosmetic dentistry · 9 years">تجميل الأسنان · ٩ سنين</div><p data-en="Veneers and smile design, digital preview before treatment.">فينير وتصميم ابتسامة، تصور رقمي قبل العلاج.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" data-en="PATIENT REVIEWS">آراء المرضى</div>
+      <h2 data-en="What patients say">المرضى بيقولوا إيه</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote"><div class="stars">★★★★★</div><p data-en="I was scared of dentists for years. Dr. Ahmed explained every step and I did not feel the injection at all.">كنت بخاف من دكاترة الأسنان سنين. د. أحمد شرح كل خطوة وحرفيًا محسّتش بالإبرة.</p><div class="who"><i>م</i><div><b>منة شريف</b><small data-en="Implant patient">مريضة زراعة</small></div></div></div>
+      <div class="quote"><div class="stars">★★★★★</div><p data-en="Booked at 6 PM and walked in at 6 PM. No waiting. The clinic is spotless and the price was exactly what they told me.">حجزت ٦ ودخلت ٦. مفيش انتظار، والعيادة نضيفة جدًا، والسعر زي ما قالولي بالظبط.</p><div class="who"><i>أ</i><div><b>أحمد فتحي</b><small data-en="Cleaning + filling">تنظيف وحشو</small></div></div></div>
+      <div class="quote"><div class="stars">★★★★★</div><p data-en="My daughter is 6 and she asks to go back. That says everything.">بنتي ٦ سنين وبتطلب تروح تاني. ده بيلخص كل حاجة.</p><div class="who"><i>س</i><div><b>سارة منير</b><small data-en="Kids dentistry">أسنان أطفال</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap book-grid">
+    <div>
+      <div class="kicker" data-en="BOOK NOW">احجز دلوقتي</div>
+      <h2 data-en="One message and we book you in">رسالة واحدة ونحجزلك</h2>
+      <p style="color:var(--muted)" data-en="Send your name and the service, and we reply with the nearest two slots on WhatsApp.">ابعت اسمك والخدمة، ونرد عليك بأقرب ميعادين على واتساب.</p>
+      <div class="info-box"><h4 data-en="Call us">اتصل بينا</h4><p class="phone">010 0000 0000</p></div>
+      <div class="info-box"><h4 data-en="Address">العنوان</h4><p data-en="12 Gameat El Dowal El Arabeya St., Mohandessin, Giza — 2nd floor, above the pharmacy">١٢ شارع جامعة الدول العربية، المهندسين، الجيزة — الدور التاني، فوق الصيدلية</p></div>
+      <div class="info-box"><h4 data-en="Working hours">مواعيد العمل</h4><p data-en="Sat–Thu · 1:00 PM – 10:00 PM · Friday by appointment">السبت – الخميس · ١ م – ١٠ م · الجمعة بموعد</p></div>
+    </div>
+    <form onsubmit="return fakeSubmit(event)">
+      <div class="field"><label data-en="Full name">الاسم بالكامل</label><input required placeholder="مثال: محمد أحمد"></div>
+      <div class="row2">
+        <div class="field"><label data-en="Mobile / WhatsApp">الموبايل / واتساب</label><input required placeholder="01xxxxxxxxx" inputmode="tel"></div>
+        <div class="field"><label data-en="Service">الخدمة</label>
+          <select><option data-en="Check-up & cleaning">كشف وتنظيف</option><option data-en="Implants">زراعة</option><option data-en="Orthodontics">تقويم</option><option data-en="Whitening / veneers">تبييض / فينير</option><option data-en="Root canal">علاج عصب</option><option data-en="Kids">أطفال</option></select>
+        </div>
+      </div>
+      <div class="field"><label data-en="Preferred day">اليوم المناسب</label><input type="date"></div>
+      <div class="field"><label data-en="Anything we should know? (optional)">حاجة تحب تقولها؟ (اختياري)</label><textarea rows="3" placeholder="..."></textarea></div>
+      <button class="btn btn-main" type="submit" data-en="Send booking request">ابعت طلب الحجز</button>
+      <p class="fineprint" data-en="We reply within 30 minutes during working hours.">بنرد في حدود ٣٠ دقيقة خلال مواعيد العمل.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-logo"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c2.9 0 4.9 1.9 4.9 4.4 0 1.9-1 3-1.5 4.8-.4 1.6-.4 3.4-1.4 4.4-.9.9-1.9.4-1.9-1 0-1-.5-1.9-1.1-1.9s-1.1.9-1.1 1.9c0 1.4-1 1.9-1.9 1-1-1-1-2.8-1.4-4.4-.5-1.8-1.5-2.9-1.5-4.8 0-2.5 2-4.4 4.9-4.4z"/></svg></span> سمايل لاين</div>
+      <p data-en="A dental clinic in Mohandessin, Giza. Implants, orthodontics, cosmetics and pediatric dentistry.">عيادة أسنان في المهندسين، الجيزة. زراعة وتقويم وتجميل وأسنان أطفال.</p>
+    </div>
+    <div><h4 data-en="Clinic">العيادة</h4><a href="#services" data-en="Services">الخدمات</a><a href="#doctors" data-en="Doctors">الدكاترة</a><a href="#reviews" data-en="Reviews">آراء المرضى</a></div>
+    <div><h4 data-en="Contact">تواصل</h4><a href="tel:+201000000000">010 0000 0000</a><a href="https://wa.me/201000000000">WhatsApp</a><a href="#">Instagram</a></div>
+    <div><h4 data-en="Hours">المواعيد</h4><p data-en="Sat–Thu · 1 PM – 10 PM">السبت – الخميس · ١ – ١٠ م</p><p data-en="Friday · by appointment">الجمعة · بموعد</p></div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-main" href="https://wa.me/201000000000" data-en=" WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> واتساب</a>
+  <a class="btn btn-line" href="tel:+201000000000" data-en=" Call"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> اتصال</a>
+</div>
+<div class="toast" id="toast">تم استلام طلبك، هنرد عليك على واتساب 👌</div>
+
+<script>
+let lang = 'ar';
+const els = [...document.querySelectorAll('[data-en]')];
+els.forEach(e => { const m = e.innerHTML.match(/^(<svg[\s\S]*?<\/svg>)/); e.dataset.arHtml = e.innerHTML; e.dataset.icon = m ? m[1] : ''; });
+document.getElementById('langBtn').addEventListener('click', () => {
+  lang = lang === 'ar' ? 'en' : 'ar';
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  els.forEach(e => { e.innerHTML = lang === 'ar' ? e.dataset.arHtml : (e.dataset.icon ? e.dataset.icon + ' ' : '') + e.dataset.en; });
+  document.getElementById('langBtn').textContent = lang === 'ar' ? 'EN' : 'ع';
+});
+function fakeSubmit(e) {
+  e.preventDefault();
+  const t = document.getElementById('toast');
+  t.textContent = lang === 'ar' ? 'تم استلام طلبك، هنرد عليك على واتساب 👌' : 'Request received. We will reply on WhatsApp 👌';
+  t.classList.add('on');
+  setTimeout(() => t.classList.remove('on'), 3200);
+  return false;
+}
+</script>
+</body>
+</html>
