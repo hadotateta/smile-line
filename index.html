@@ -169,9 +169,22 @@ footer a:hover{color:#5ee3cf}
 .story-visual{color:#fff}
 .tel .ico{width:17px;height:17px}
 .logo-mark .ico{width:20px;height:20px}
+
+/* ===== demo notice ===== */
+.demo-bar{position:fixed;top:0;left:0;right:0;height:40px;z-index:300;background:#f5b301;color:#231a05;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:800;padding:0 16px;box-shadow:0 2px 10px rgba(0,0,0,.16)}
+body{padding-top:40px}
+header{top:40px}
+.demo-note{font-size:12.5px;color:#7d5f14;background:#fff8e1;border:1px dashed #e0b34a;border-radius:10px;padding:9px 12px;margin:12px 0 0;text-align:center;font-weight:700}
+fieldset.demo-fieldset{border:0;margin:0;padding:0;min-width:0}
+.demo-fieldset input,.demo-fieldset select,.demo-fieldset textarea{background:#eef2f4!important;color:#8a99a3!important;cursor:not-allowed}
+.demo-short{display:none}
+.demo-cap{display:block;font-size:12px;color:#8a6d1f;font-weight:700;margin:8px auto 0;max-width:520px}
+@media(max-width:620px){.demo-long{display:none}.demo-short{display:inline}.demo-bar{height:48px;font-size:12.5px;line-height:1.3;padding:0 10px}body{padding-top:48px}header{top:48px}}
 </style>
 </head>
 <body>
+<div class="demo-bar"><span class="demo-long">نموذج تجريبي — صفحة توضيحية من محمد معروف، مش موقع شغال</span><span class="demo-short">نموذج تجريبي — مش موقع شغال</span></div>
+
 
 <header>
   <div class="wrap nav">
@@ -188,7 +201,7 @@ footer a:hover{color:#5ee3cf}
     </nav>
     <div class="nav-actions">
       <button class="lang" id="langBtn">EN</button>
-      <a class="tel" href="tel:+201000000000"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> <span class="num">010 0000 0000</span></a>
+      <a class="tel" href="#" onclick="return false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> <span class="num">01X XXXX XXXX</span></a>
     </div>
   </div>
 </header>
@@ -200,7 +213,7 @@ footer a:hover{color:#5ee3cf}
       <h1 data-en="Your smile deserves the best care">ابتسامتك تستاهل <em>أحسن رعاية</em></h1>
       <p class="lead" data-en="A modern dental clinic in Mohandessin. Implants, orthodontics, whitening and pediatric dentistry with German-standard sterilization and a team that explains every step before it starts.">عيادة أسنان حديثة في المهندسين. زراعة، تقويم، تبييض، وطب أسنان أطفال، بمعايير تعقيم ألماني وفريق بيشرحلك كل خطوة قبل ما تبدأ.</p>
       <div class="hero-cta">
-        <a class="btn btn-main" href="https://wa.me/201000000000" data-en=" Book on WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> احجز على واتساب</a>
+        <a class="btn btn-main" href="#" onclick="return false" data-en=" Book on WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> احجز على واتساب</a>
         <a class="btn btn-ghost" href="#services" data-en="See services">شوف الخدمات</a>
       </div>
       <div class="trust">
@@ -212,7 +225,7 @@ footer a:hover{color:#5ee3cf}
     <div class="hero-card">
       <div class="tooth"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c2.9 0 4.9 1.9 4.9 4.4 0 1.9-1 3-1.5 4.8-.4 1.6-.4 3.4-1.4 4.4-.9.9-1.9.4-1.9-1 0-1-.5-1.9-1.1-1.9s-1.1.9-1.1 1.9c0 1.4-1 1.9-1.9 1-1-1-1-2.8-1.4-4.4-.5-1.8-1.5-2.9-1.5-4.8 0-2.5 2-4.4 4.9-4.4z"/></svg></div>
       <h3 data-en="Nearest available slots">أقرب مواعيد متاحة</h3>
-      <p class="hint" data-en="Same-day appointments for new patients">مواعيد في نفس اليوم للمرضى الجدد</p>
+      <p class="hint" data-en="This is what the booking panel looks like — no real booking">ده شكل لوحة الحجز — مفيش حجز فعلي</p>
       <div class="slot"><span data-en="Today · 5:30 PM">النهاردة · ٥:٣٠ م</span><span class="tag" data-en="Available">متاح</span></div>
       <div class="slot"><span data-en="Today · 7:00 PM">النهاردة · ٧:٠٠ م</span><span class="tag" data-en="Available">متاح</span></div>
       <div class="slot"><span data-en="Tomorrow · 12:00 PM">بكرة · ١٢:٠٠ م</span><span class="tag" data-en="Available">متاح</span></div>
@@ -265,6 +278,7 @@ footer a:hover{color:#5ee3cf}
       <div class="kicker" style="color:#5ee3cf" data-en="OUR TEAM">فريقنا</div>
       <h2 data-en="Doctors you can ask anything">دكاترة تقدر تسألهم في أي حاجة</h2>
       <p data-en="Every doctor here explains the treatment in plain language, before and after.">كل دكتور هنا بيشرح العلاج ببساطة، قبل وبعد.</p>
+      <p class="demo-cap" style="color:#8ef0e2">أسماء الدكاترة والبيانات دي أمثلة توضيحية.</p>
     </div>
     <div class="grid-3">
       <div class="doc"><div class="avatar"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5.2 20.5c0-3.8 3-6.8 6.8-6.8s6.8 3 6.8 6.8"/></svg></div><h3 data-en="Dr. Ahmed Sabry">د. أحمد صبري</h3><div class="role" data-en="Implantology · 14 years">زراعة الأسنان · ١٤ سنة</div><p data-en="Master's in oral surgery, Cairo University. Over 1,800 implants placed.">ماجستير جراحة الفم، جامعة القاهرة. أكثر من ١٨٠٠ زرعة.</p></div>
@@ -279,6 +293,7 @@ footer a:hover{color:#5ee3cf}
     <div class="sec-head">
       <div class="kicker" data-en="PATIENT REVIEWS">آراء المرضى</div>
       <h2 data-en="What patients say">المرضى بيقولوا إيه</h2>
+      <p class="demo-cap">الأسماء والآراء دي أمثلة توضيحية، مش مرضى حقيقيين.</p>
     </div>
     <div class="quotes">
       <div class="quote"><div class="stars">★★★★★</div><p data-en="I was scared of dentists for years. Dr. Ahmed explained every step and I did not feel the injection at all.">كنت بخاف من دكاترة الأسنان سنين. د. أحمد شرح كل خطوة وحرفيًا محسّتش بالإبرة.</p><div class="who"><i>م</i><div><b>منة شريف</b><small data-en="Implant patient">مريضة زراعة</small></div></div></div>
@@ -294,11 +309,12 @@ footer a:hover{color:#5ee3cf}
       <div class="kicker" data-en="BOOK NOW">احجز دلوقتي</div>
       <h2 data-en="One message and we book you in">رسالة واحدة ونحجزلك</h2>
       <p style="color:var(--muted)" data-en="Send your name and the service, and we reply with the nearest two slots on WhatsApp.">ابعت اسمك والخدمة، ونرد عليك بأقرب ميعادين على واتساب.</p>
-      <div class="info-box"><h4 data-en="Call us">اتصل بينا</h4><p class="phone">010 0000 0000</p></div>
+      <div class="info-box"><h4 data-en="Call us">اتصل بينا</h4><p class="phone">01X XXXX XXXX</p></div>
       <div class="info-box"><h4 data-en="Address">العنوان</h4><p data-en="12 Gameat El Dowal El Arabeya St., Mohandessin, Giza — 2nd floor, above the pharmacy">١٢ شارع جامعة الدول العربية، المهندسين، الجيزة — الدور التاني، فوق الصيدلية</p></div>
       <div class="info-box"><h4 data-en="Working hours">مواعيد العمل</h4><p data-en="Sat–Thu · 1:00 PM – 10:00 PM · Friday by appointment">السبت – الخميس · ١ م – ١٠ م · الجمعة بموعد</p></div>
     </div>
-    <form onsubmit="return fakeSubmit(event)">
+    <form class="demo-form" onsubmit="return false">
+      <fieldset class="demo-fieldset" disabled>
       <div class="field"><label data-en="Full name">الاسم بالكامل</label><input required placeholder="مثال: محمد أحمد"></div>
       <div class="row2">
         <div class="field"><label data-en="Mobile / WhatsApp">الموبايل / واتساب</label><input required placeholder="01xxxxxxxxx" inputmode="tel"></div>
@@ -308,8 +324,9 @@ footer a:hover{color:#5ee3cf}
       </div>
       <div class="field"><label data-en="Preferred day">اليوم المناسب</label><input type="date"></div>
       <div class="field"><label data-en="Anything we should know? (optional)">حاجة تحب تقولها؟ (اختياري)</label><textarea rows="3" placeholder="..."></textarea></div>
-      <button class="btn btn-main" type="submit" data-en="Send booking request">ابعت طلب الحجز</button>
-      <p class="fineprint" data-en="We reply within 30 minutes during working hours.">بنرد في حدود ٣٠ دقيقة خلال مواعيد العمل.</p>
+      </fieldset>
+      <button class="btn btn-main" type="button" data-en="Send (demo only)">إرسال (نموذج توضيحي)</button>
+      <p class="demo-note">ده نموذج — مفيش حجز فعلي، والبيانات مش بتتبعت ولا بتتسجل.</p>
     </form>
   </div>
 </section>
@@ -321,14 +338,14 @@ footer a:hover{color:#5ee3cf}
       <p data-en="A dental clinic in Mohandessin, Giza. Implants, orthodontics, cosmetics and pediatric dentistry.">عيادة أسنان في المهندسين، الجيزة. زراعة وتقويم وتجميل وأسنان أطفال.</p>
     </div>
     <div><h4 data-en="Clinic">العيادة</h4><a href="#services" data-en="Services">الخدمات</a><a href="#doctors" data-en="Doctors">الدكاترة</a><a href="#reviews" data-en="Reviews">آراء المرضى</a></div>
-    <div><h4 data-en="Contact">تواصل</h4><a href="tel:+201000000000">010 0000 0000</a><a href="https://wa.me/201000000000">WhatsApp</a><a href="#">Instagram</a></div>
+    <div><h4 data-en="Contact">تواصل</h4><a href="#" onclick="return false">01X XXXX XXXX</a><a href="#" onclick="return false">WhatsApp</a><a href="#">Instagram</a></div>
     <div><h4 data-en="Hours">المواعيد</h4><p data-en="Sat–Thu · 1 PM – 10 PM">السبت – الخميس · ١ – ١٠ م</p><p data-en="Friday · by appointment">الجمعة · بموعد</p></div>
   </div>
 </footer>
 
 <div class="mobile-bar">
-  <a class="btn btn-main" href="https://wa.me/201000000000" data-en=" WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> واتساب</a>
-  <a class="btn btn-line" href="tel:+201000000000" data-en=" Call"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> اتصال</a>
+  <a class="btn btn-main" href="#" onclick="return false" data-en=" WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> واتساب</a>
+  <a class="btn btn-line" href="#" onclick="return false" data-en=" Call"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> اتصال</a>
 </div>
 <div class="toast" id="toast">تم استلام طلبك، هنرد عليك على واتساب 👌</div>
 
